@@ -1,14 +1,18 @@
 ---
 ---
 
-% Add BibTeX entries here when you have papers to list.
-% Mark a paper as featured on the about page by adding `selected={true}`.
-%
-% Example:
-% @article{rajan2026something,
-%   title   = {Your Paper Title},
-%   author  = {Rajan, Aswin Raj and Coauthor, Name},
-%   journal = {Venue},
-%   year    = {2026},
-%   selected= {true},
-% }
+@article{r2026splitverify,
+  title = {{SplitVerify}: {CPU-GPU} Speculative Verification for Exact Long-Context Decoding},
+  author = {R, Aswin Raj},
+  journal = {arXiv preprint arXiv:2611.39543},
+  year = {2026},
+  month = nov,
+  doi = {10.48550/arXiv.2611.39543},
+  url = {https://arxiv.org/abs/2611.39543},
+  arxiv = {2611.39543},
+  pdf = {https://arxiv.org/pdf/2611.39543},
+  abbr = {Preprint},
+  abstract = {SplitVerify divides speculative verification attention between CPU and GPU to accelerate long-context LLM decoding while preserving exact full attention. The CPU processes part of the offloaded KV cache in host memory, reusing it across drafted tokens and reducing transfers to the GPU. A cost model guides the division of work between the two processors.},
+  selected = {true},
+  bibtex_show = {true}
+}

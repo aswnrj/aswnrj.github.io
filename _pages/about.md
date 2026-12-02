@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>              </p>
 
-selected_papers: false # flip to true once you have papers in _bibliography/papers.bib
+selected_papers: true
 social: true # social icons at the bottom of the page
 
 announcements:
@@ -23,7 +23,7 @@ latest_posts:
   limit: 3
 ---
 
-Hi, I'm Aswin, a Software Engineer II at **Microsoft**, where I work on production AI and large-scale software systems.
+Hi, I'm Aswin Raj R, a Software Engineer II at **Microsoft**, where I work on production AI and large-scale software systems.
 
 I hold a B.Tech. in **Electrical Engineering from IIT Madras**. My interests lie in **ML systems**, particularly efficient LLM inference, KV-cache management, heterogeneous memory, Mixture-of-Experts, and systems for agentic workloads.
 

@@ -5,16 +5,16 @@
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Aswin
 middle_name: Raj
-last_name: Rajan
+last_name: R
 contact_note: >
   Email is the fastest way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Personal site of Aswin Raj Rajan — software engineer, building things and writing about them.
+  Personal site of Aswin Raj R — software engineer, building things and writing about them.
 footer_text: >
   Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the
   <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: aswin raj rajan, software engineer, machine learning, research, blog, portfolio
+keywords: aswin raj r, software engineer, machine learning, research, blog, portfolio
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 👨🏻‍💻 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
@@ -281,7 +281,7 @@ display_categories: [] # same for categories
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Rajan]
+  last_name: [R]
   first_name: [Aswin Raj]
 
   style: apa
