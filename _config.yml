@@ -337,6 +337,8 @@ filtered_bibtex_keywords:
     pmid,
     poster,
     preview,
+    preview_alt,
+    preview_caption,
     selected,
     slides,
     supp,
