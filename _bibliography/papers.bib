@@ -14,7 +14,6 @@
   abbr = {Preprint},
   preview = {splitverify-figure-1.png},
   preview_alt = {Figure 1 compares streaming, CPU-only attention, and an ideal CPU-GPU split for one verification layer of Llama-3.1-8B at 128K context on A100.},
-  preview_caption = {Figure 1. Ideal split timing, not measured end-to-end throughput.},
   abstract = {SplitVerify divides speculative verification attention between CPU and GPU to accelerate long-context LLM decoding while preserving exact full attention. The CPU processes part of the offloaded KV cache in host memory, reusing it across drafted tokens and reducing transfers to the GPU. A cost model guides the division of work between the two processors.},
   selected = {true},
   bibtex_show = {true}
