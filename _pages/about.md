@@ -2,7 +2,6 @@
 layout: about
 title: about
 permalink: /
-subtitle: "Software Engineer at <a href='https://microsoft.com'>Microsoft</a>. Interested in ML systems and efficient foundation model inference."
 
 profile:
   align: right
@@ -23,8 +22,8 @@ latest_posts:
   limit: 3
 ---
 
-Hi, I'm Aswin Raj R, a Software Engineer II at **Microsoft**, where I work on production AI and large-scale software systems.
+I am a Software Engineer II at **Microsoft**, where I work on Copilot and calendar features in Outlook and Teams ([more about my work](/experience/)).
 
-I hold a B.Tech. in **Electrical Engineering from IIT Madras**. My interests lie in **ML systems**, particularly efficient LLM inference, KV-cache management, heterogeneous memory, Mixture-of-Experts, and systems for agentic workloads.
+I hold a B.Tech. in **Electrical Engineering from IIT Madras**. My research interests are in **ML systems**, particularly efficient LLM inference, KV-cache management, heterogeneous memory, Mixture-of-Experts, and systems for agentic workloads.
 
 This site features selected technical notes, projects, and research updates. You can reach me by [email](mailto:aswnrj.r@gmail.com).
