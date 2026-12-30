@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-experience",
+          title: "experience",
+          description: "Industry work, teaching and awards.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/experience/";
+          },
         },{id: "nav-projects",
           title: "projects",
           description: "Independent projects, mostly in ML systems and inference efficiency.",
